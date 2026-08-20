@@ -2,10 +2,10 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxtweet.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/twitter-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/twitter-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/twitter-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/twitter-clone/#features)
 
-**MXTweet** is a production-ready, white-label Twitter clone: a complete social network with feeds, threads, DMs, and creator monetization — delivered with **100% source code ownership** in **6 working days**.
+**mxtweet** is a production-ready, white-label Twitter clone: a complete social network with feeds, threads, DMs, and creator monetization — delivered with **100% source code ownership** in **6 working days**.
 
 > 🐦 **See it running before you talk to anyone.** Live iOS, Android, web, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/twitter-clone#demo). No sales call required.
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$6,399**, transparent on the [solution page](https://miracuves.com/twitter-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$6,399**, transparent on the [solution page](https://miracuves.com/twitter-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom social platforms run $80k–$400k and 5–9 months. A proven white-label 
 ## 📚 Resources
 
 - 📖 [Twitter Clone — Full Solution Page](https://miracuves.com/twitter-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Social Network App Cost in 2026?](https://miracuves.com/twitter-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Twitter Clone Script in 2026](https://miracuves.com/twitter-clone/blog/) features, pricing & launch guide
-- 🧠 [Why Federated Networks Are the Future of Social](https://miracuves.com/twitter-clone/blog/) ActivityPub & the open social graph
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/twitter-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Social Network App Cost in 2026?](https://miracuves.com/twitter-clone#features) pricing breakdown & what's included
+- 📝 [Best Twitter Clone Script in 2026](https://miracuves.com/twitter-clone#features) features, pricing & launch guide
+- 🧠 [Why Federated Networks Are the Future of Social](https://miracuves.com/twitter-clone#features) ActivityPub & the open social graph
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/twitter-clone#faq) every claim we make, verified
+- 💻 [Twitter Clone — Technical Stack](https://miracuves.com/twitter-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Twitter Clone — How It Works / User Flow](https://miracuves.com/twitter-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom social platforms run $80k–$400k and 5–9 months. A proven white-label 
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/twitter-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/twitter-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: twitter clone, twitter clone script, social network, microblogging, white label social, creator monetization, Flutter social app, Node.js social platform*
 
@@ -106,7 +108,7 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Twitter Clone
-{MX_NAME}         MXTweet
+{MX_NAME}         mxtweet
 {CATEGORY}        Social Network & Microblogging Platform
 {DEMO_WEB}        mxtweet.mimeld.com
 {PRICE}           $6,399
